@@ -1,0 +1,526 @@
+{
+  "team_id": 9242093,
+  "gameweek": 19,
+  "generated_at": "2027-01-01T15:35:34.194932+00:00",
+  "approve_state": "APPROVE",
+  "projection_model": "ml",
+  "confidence": 0.98,
+  "recommended_scenario": {
+    "label": "Bogle -> Konsa, Vuskovic -> Van Hecke (both free)",
+    "moves": [
+      {
+        "sell_player_id": 330,
+        "buy_player_id": 31,
+        "sell_value_tenths": 47,
+        "buy_price_tenths": 44,
+        "buy_risk_tier": "risky"
+      },
+      {
+        "sell_player_id": 504,
+        "buy_player_id": 112,
+        "sell_value_tenths": 53,
+        "buy_price_tenths": 51,
+        "buy_risk_tier": "risky"
+      }
+    ],
+    "free_transfers_used": 2,
+    "paid_transfers": 0,
+    "points_hit": 0,
+    "resulting_bank_tenths": 6,
+    "baseline_ep_1gw": 65.39,
+    "new_ep_1gw": 69.66,
+    "baseline_ep_5gw": 311.22,
+    "new_ep_5gw": 330.85,
+    "ep_gain_1gw": 4.27,
+    "ep_gain_5gw": 19.63,
+    "net_ep_gain_5gw": 19.63,
+    "rationale": "Greedy 2nd transfer on top of the best single transfer found.",
+    "risk_notes": [],
+    "recommended": true
+  },
+  "transfer_scenarios": [
+    {
+      "label": "Bogle -> Konsa, Vuskovic -> Van Hecke (both free)",
+      "moves": [
+        {
+          "sell_player_id": 330,
+          "buy_player_id": 31,
+          "sell_value_tenths": 47,
+          "buy_price_tenths": 44,
+          "buy_risk_tier": "risky"
+        },
+        {
+          "sell_player_id": 504,
+          "buy_player_id": 112,
+          "sell_value_tenths": 53,
+          "buy_price_tenths": 51,
+          "buy_risk_tier": "risky"
+        }
+      ],
+      "free_transfers_used": 2,
+      "paid_transfers": 0,
+      "points_hit": 0,
+      "resulting_bank_tenths": 6,
+      "baseline_ep_1gw": 65.39,
+      "new_ep_1gw": 69.66,
+      "baseline_ep_5gw": 311.22,
+      "new_ep_5gw": 330.85,
+      "ep_gain_1gw": 4.27,
+      "ep_gain_5gw": 19.63,
+      "net_ep_gain_5gw": 19.63,
+      "rationale": "Greedy 2nd transfer on top of the best single transfer found.",
+      "risk_notes": [],
+      "recommended": true
+    },
+    {
+      "label": "Bogle -> Konsa (free)",
+      "moves": [
+        {
+          "sell_player_id": 330,
+          "buy_player_id": 31,
+          "sell_value_tenths": 47,
+          "buy_price_tenths": 44,
+          "buy_risk_tier": "risky"
+        }
+      ],
+      "free_transfers_used": 1,
+      "paid_transfers": 0,
+      "points_hit": 0,
+      "resulting_bank_tenths": 4,
+      "baseline_ep_1gw": 65.39,
+      "new_ep_1gw": 67.41,
+      "baseline_ep_5gw": 311.22,
+      "new_ep_5gw": 318.94,
+      "ep_gain_1gw": 2.02,
+      "ep_gain_5gw": 7.72,
+      "net_ep_gain_5gw": 7.72,
+      "rationale": "Projected Bogle 14.0 vs Konsa 21.7 pts over the next 5 GWs (best-XI impact, not raw player comparison).",
+      "risk_notes": [
+        "Konsa: injury_or_availability_doubt"
+      ],
+      "recommended": true
+    },
+    {
+      "label": "Bogle -> Boscagli (free)",
+      "moves": [
+        {
+          "sell_player_id": 330,
+          "buy_player_id": 114,
+          "sell_value_tenths": 47,
+          "buy_price_tenths": 45,
+          "buy_risk_tier": "risky"
+        }
+      ],
+      "free_transfers_used": 1,
+      "paid_transfers": 0,
+      "points_hit": 0,
+      "resulting_bank_tenths": 3,
+      "baseline_ep_1gw": 65.39,
+      "new_ep_1gw": 67.58,
+      "baseline_ep_5gw": 311.22,
+      "new_ep_5gw": 316.63,
+      "ep_gain_1gw": 2.19,
+      "ep_gain_5gw": 5.41,
+      "net_ep_gain_5gw": 5.41,
+      "rationale": "Projected Bogle 14.0 vs Boscagli 19.4 pts over the next 5 GWs (best-XI impact, not raw player comparison).",
+      "risk_notes": [
+        "Boscagli: injury_or_availability_doubt"
+      ],
+      "recommended": true
+    },
+    {
+      "label": "Bogle -> Justin (free)",
+      "moves": [
+        {
+          "sell_player_id": 330,
+          "buy_player_id": 332,
+          "sell_value_tenths": 47,
+          "buy_price_tenths": 46,
+          "buy_risk_tier": "risky"
+        }
+      ],
+      "free_transfers_used": 1,
+      "paid_transfers": 0,
+      "points_hit": 0,
+      "resulting_bank_tenths": 2,
+      "baseline_ep_1gw": 65.39,
+      "new_ep_1gw": 66.5,
+      "baseline_ep_5gw": 311.22,
+      "new_ep_5gw": 315.15,
+      "ep_gain_1gw": 1.11,
+      "ep_gain_5gw": 3.93,
+      "net_ep_gain_5gw": 3.93,
+      "rationale": "Projected Bogle 14.0 vs Justin 17.9 pts over the next 5 GWs (best-XI impact, not raw player comparison).",
+      "risk_notes": [
+        "Justin: injury_or_availability_doubt"
+      ],
+      "recommended": true
+    },
+    {
+      "label": "Bogle -> Castagne (free)",
+      "moves": [
+        {
+          "sell_player_id": 330,
+          "buy_player_id": 258,
+          "sell_value_tenths": 47,
+          "buy_price_tenths": 44,
+          "buy_risk_tier": "risky"
+        }
+      ],
+      "free_transfers_used": 1,
+      "paid_transfers": 0,
+      "points_hit": 0,
+      "resulting_bank_tenths": 4,
+      "baseline_ep_1gw": 65.39,
+      "new_ep_1gw": 65.67,
+      "baseline_ep_5gw": 311.22,
+      "new_ep_5gw": 314.57,
+      "ep_gain_1gw": 0.28,
+      "ep_gain_5gw": 3.35,
+      "net_ep_gain_5gw": 3.35,
+      "rationale": "Projected Bogle 14.0 vs Castagne 17.3 pts over the next 5 GWs (best-XI impact, not raw player comparison).",
+      "risk_notes": [],
+      "recommended": true
+    },
+    {
+      "label": "Ajayi -> Affengruber (free)",
+      "moves": [
+        {
+          "sell_player_id": 279,
+          "buy_player_id": 650,
+          "sell_value_tenths": 41,
+          "buy_price_tenths": 42,
+          "buy_risk_tier": "risky"
+        }
+      ],
+      "free_transfers_used": 1,
+      "paid_transfers": 0,
+      "points_hit": 0,
+      "resulting_bank_tenths": 0,
+      "baseline_ep_1gw": 65.39,
+      "new_ep_1gw": 65.42,
+      "baseline_ep_5gw": 311.22,
+      "new_ep_5gw": 313.48,
+      "ep_gain_1gw": 0.03,
+      "ep_gain_5gw": 2.26,
+      "net_ep_gain_5gw": 2.26,
+      "rationale": "Projected Ajayi 12.6 vs Affengruber 16.2 pts over the next 5 GWs (best-XI impact, not raw player comparison).",
+      "risk_notes": [
+        "Affengruber: injury_or_availability_doubt"
+      ],
+      "recommended": true
+    },
+    {
+      "label": "Roll transfer (make no changes)",
+      "moves": [],
+      "free_transfers_used": 0,
+      "paid_transfers": 0,
+      "points_hit": 0,
+      "resulting_bank_tenths": 1,
+      "baseline_ep_1gw": 65.39,
+      "new_ep_1gw": 65.39,
+      "baseline_ep_5gw": 311.22,
+      "new_ep_5gw": 311.22,
+      "ep_gain_1gw": 0.0,
+      "ep_gain_5gw": 0.0,
+      "net_ep_gain_5gw": 0.0,
+      "rationale": "Keeps 5 free transfer(s) available next gameweek. Always the safe default when no transfer clears the minimum recommended net gain.",
+      "risk_notes": [],
+      "recommended": false
+    }
+  ],
+  "lineups_by_strategy": {
+    "conservative": {
+      "strategy": "conservative",
+      "starting_xi": [
+        1,
+        68,
+        400,
+        40,
+        154,
+        316,
+        411,
+        165,
+        279,
+        31,
+        112
+      ],
+      "bench_order": [
+        15,
+        115,
+        586,
+        572
+      ],
+      "captain_id": 411,
+      "vice_captain_id": 1,
+      "formation": "3-4-3",
+      "total_expected_points": 67.83,
+      "total_floor_points": 9.28,
+      "total_ceiling_points": 110.36,
+      "risk_aversion": null,
+      "total_risk_adjusted_score": null
+    },
+    "balanced": {
+      "strategy": "balanced",
+      "starting_xi": [
+        1,
+        115,
+        68,
+        400,
+        40,
+        154,
+        15,
+        316,
+        411,
+        31,
+        112
+      ],
+      "bench_order": [
+        165,
+        279,
+        586,
+        572
+      ],
+      "captain_id": 411,
+      "vice_captain_id": 400,
+      "formation": "3-5-2",
+      "total_expected_points": 69.66,
+      "total_floor_points": 9.1,
+      "total_ceiling_points": 115.15,
+      "risk_aversion": null,
+      "total_risk_adjusted_score": null
+    },
+    "aggressive": {
+      "strategy": "aggressive",
+      "starting_xi": [
+        1,
+        115,
+        68,
+        400,
+        40,
+        154,
+        15,
+        316,
+        411,
+        31,
+        112
+      ],
+      "bench_order": [
+        165,
+        279,
+        586,
+        572
+      ],
+      "captain_id": 400,
+      "vice_captain_id": 154,
+      "formation": "3-5-2",
+      "total_expected_points": 65.57,
+      "total_floor_points": 9.05,
+      "total_ceiling_points": 116.19,
+      "risk_aversion": null,
+      "total_risk_adjusted_score": null
+    },
+    "risk_adjusted": {
+      "strategy": "risk_adjusted",
+      "starting_xi": [
+        115,
+        68,
+        15,
+        316,
+        411,
+        572,
+        165,
+        586,
+        279,
+        31,
+        112
+      ],
+      "bench_order": [
+        40,
+        154,
+        400,
+        1
+      ],
+      "captain_id": 586,
+      "vice_captain_id": 572,
+      "formation": "5-2-3",
+      "total_expected_points": 49.42,
+      "total_floor_points": 6.2,
+      "total_ceiling_points": 84.59,
+      "risk_aversion": 1.0,
+      "total_risk_adjusted_score": -46.97
+    }
+  },
+  "key_risks": [
+    "Raya: injury_or_availability_doubt",
+    "Doku: injury_or_availability_doubt",
+    "Palmer: injury_or_availability_doubt",
+    "Emersonn: injury_or_availability_doubt",
+    "Haaland: injury_or_availability_doubt",
+    "Konsa: injury_or_availability_doubt",
+    "Van Hecke: injury_or_availability_doubt"
+  ],
+  "what_would_change_this": [
+    "Late injury/suspension news on any starter or the captain before the deadline.",
+    "A confirmed change to predicted lineups (e.g. a key player ruled out in a press conference) after this report was generated.",
+    "A price change that alters what you can afford -- re-run before the deadline if it's been more than a few hours.",
+    "If the sell candidate's price rises before you act, your effective budget shrinks and this exact transfer may no longer be affordable."
+  ],
+  "squad_risk_profiles": {
+    "1": {
+      "player_id": 1,
+      "tier": "risky",
+      "std_dev": 2.431,
+      "coefficient_of_variation": 0.66,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.66).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "330": {
+      "player_id": 330,
+      "tier": "risky",
+      "std_dev": 3.936,
+      "coefficient_of_variation": 1.367,
+      "reasons": [
+        "Wide spread relative to expectation (CV=1.37).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "504": {
+      "player_id": 504,
+      "tier": "risky",
+      "std_dev": 2.84,
+      "coefficient_of_variation": 0.871,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.87).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "115": {
+      "player_id": 115,
+      "tier": "risky",
+      "std_dev": 3.328,
+      "coefficient_of_variation": 0.999,
+      "reasons": [
+        "Wide spread relative to expectation (CV=1.00)."
+      ]
+    },
+    "68": {
+      "player_id": 68,
+      "tier": "risky",
+      "std_dev": 3.422,
+      "coefficient_of_variation": 0.675,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.68)."
+      ]
+    },
+    "400": {
+      "player_id": 400,
+      "tier": "risky",
+      "std_dev": 4.132,
+      "coefficient_of_variation": 0.684,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.68).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "40": {
+      "player_id": 40,
+      "tier": "risky",
+      "std_dev": 3.796,
+      "coefficient_of_variation": 0.804,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.80)."
+      ]
+    },
+    "154": {
+      "player_id": 154,
+      "tier": "risky",
+      "std_dev": 3.952,
+      "coefficient_of_variation": 0.683,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.68).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "15": {
+      "player_id": 15,
+      "tier": "risky",
+      "std_dev": 3.773,
+      "coefficient_of_variation": 0.724,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.72)."
+      ]
+    },
+    "316": {
+      "player_id": 316,
+      "tier": "risky",
+      "std_dev": 3.07,
+      "coefficient_of_variation": 0.596,
+      "reasons": [
+        "Moderate spread relative to expectation (CV=0.60).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "411": {
+      "player_id": 411,
+      "tier": "risky",
+      "std_dev": 3.706,
+      "coefficient_of_variation": 0.366,
+      "reasons": [
+        "Moderate spread relative to expectation (CV=0.37).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "572": {
+      "player_id": 572,
+      "tier": "risky",
+      "std_dev": 2.064,
+      "coefficient_of_variation": 0.605,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.60)."
+      ]
+    },
+    "165": {
+      "player_id": 165,
+      "tier": "risky",
+      "std_dev": 2.899,
+      "coefficient_of_variation": 0.7,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.70).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    },
+    "586": {
+      "player_id": 586,
+      "tier": "risky",
+      "std_dev": 0.0,
+      "coefficient_of_variation": null,
+      "reasons": [
+        "Expected points too low (0.0) for a stable CV estimate.",
+        "Live injury/availability doubt -- real chance of not playing at all.",
+        "Inconsistent minutes when selected -- rotation risk."
+      ]
+    },
+    "279": {
+      "player_id": 279,
+      "tier": "risky",
+      "std_dev": 2.263,
+      "coefficient_of_variation": 0.88,
+      "reasons": [
+        "Wide spread relative to expectation (CV=0.88).",
+        "Live injury/availability doubt -- real chance of not playing at all."
+      ]
+    }
+  },
+  "fixture_correlation": {
+    "same_team_rho": 0.0297,
+    "opponent_rho": -0.0349,
+    "n_same_team_gameweeks": 38,
+    "n_opponent_gameweeks": 38
+  },
+  "starting_xi_independent_variance": 131.61669073244119,
+  "starting_xi_correlated_variance": 131.30416517686322,
+  "transfer_timing": null
+}
